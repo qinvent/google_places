@@ -17,9 +17,9 @@ Gem::Specification.new do |s|
   s.executables   = `git ls-files -- bin/*`.split("\n").map{ |f| File.basename(f) }
   s.require_paths = ['lib']
 
-  s.add_dependency 'httparty',                '>= 0.13.1'
+  s.add_dependency 'httparty',                '>= 0.24.0'
   s.add_development_dependency 'rspec',       '~> 3.0'
-  s.add_development_dependency 'addressable', '~> 2.4.0'
+  s.add_development_dependency 'addressable', '~> 2.9'
   s.add_development_dependency 'webmock',     '~> 1.18'
   s.add_development_dependency 'vcr',         '~> 2.9'
 end
